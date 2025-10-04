@@ -1,0 +1,41 @@
+@import url(//fonts.googleapis.com/css?family=Montserrat:300,400,500);
+.team1 {
+  font-family: "Montserrat", sans-serif;
+	color: #8d97ad;
+  font-weight: 300;
+}
+
+.team1 h1, .team1 h2, .team1 h3, .team1 h4, .team1 h5, .team1 h6 {
+  color: #3e4555;
+}
+
+.team1 .font-weight-medium {
+	font-weight: 500;
+}
+
+.team1 .bg-light {
+    background-color: white !important;
+}
+
+.team1 .subtitle {
+    color: #8d97ad;
+    line-height: 24px;
+}
+
+.team1 .pro-pic {
+  min-height: 200px;
+}
+
+.team1 .pro-pic .card-img-overlay {
+  background: rgba(26, 139, 243, 0.87);
+  display: none;
+}
+
+.team1 .pro-pic .card-img-overlay ul {
+  top: 50%;
+}
+.pd-4 {
+  padding: 20px 0 0 20px !important;
+}
+
+

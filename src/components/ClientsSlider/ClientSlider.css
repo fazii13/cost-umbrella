@@ -1,0 +1,23 @@
+/* ClientSlider.css */
+
+.client-header {
+    font-weight: bold;
+    text-align: left;
+    border-right: 2px solid lightgray;
+    font-size: 1.5rem; /* Default font size */
+  }
+  
+  /* Media query for devices with a max width of 768px */
+  @media (max-width: 768px) {
+    .client-header {
+      font-size: 12px; /* Smaller font size for tablets */
+    }
+  }
+  
+  /* Media query for devices with a max width of 576px */
+  @media (max-width: 576px) {
+    .client-header {
+      font-size: 12px; /* Even smaller font size for mobile devices */
+    }
+  }
+  
